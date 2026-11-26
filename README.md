@@ -1,37 +1,99 @@
 # Usifo Emmanuel Sunday
 
-**Frontend Engineer** · React · TypeScript · UI architecture · Responsive design
+**Frontend Engineer** | React · TypeScript · Design Systems · Accessibility · Performance · AI-Assisted Development
 
-I’m a self-taught frontend engineer with a B.Sc. in Mathematics, building thoughtful, maintainable interfaces with a focus on usability, performance, and polished interaction design. I’ve worked with JavaScript and TypeScript since 2025 and React since 2026.
+I am a self-taught frontend engineer with a B.Sc. in Mathematics, focused on building durable, scalable, and responsive interfaces that serve users across regions and continents.
 
-## Featured projects
+I care deeply about product quality, frontend performance, and thoughtful interaction design. I enjoy creating interfaces that feel smooth, intuitive, and polished—especially when animation and visual detail improve usability.
 
-| Project | What it demonstrates | Stack |
+---
+
+## Profile
+
+- Working with **JavaScript and TypeScript since 2025** and **React since mid-2026**, with an emphasis on interfaces that remain maintainable, efficient, and responsive as they grow.
+- Holder of a **B.Sc. in Mathematics**. I apply mathematical reasoning to optimization, system design, and scalability decisions.
+- Committed to building large-scale frontend systems that serve people across different regions and devices.
+- A dedicated reader who learns through books, documentation, and research, and enjoys understanding the details behind the technologies I use.
+- Detail-oriented by habit: small decisions often determine the quality, performance, and polish of a product.
+- Interested in purposeful animation and interaction design that enhances usability and delight.
+- Programming tutor with experience in one-on-one instruction.
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack |
 |---|---|---|
-| [**Tic-Tac-Toe — Zustand State Architecture**](https://github.com/humbleUSE/tic-tac-toe-zustand) | Composed Zustand middleware, selective persistence, derived selectors, and performance-conscious subscriptions. | React · TypeScript · Zustand |
-| [**TechWire Feed**](https://github.com/humbleUSE/techwire-feed) | A Hacker News-inspired reader with searchable, sortable stories and a responsive reading experience. | React · TypeScript · Vite |
-| [**Tic-Tac-Toe — Move History & Replay**](https://github.com/humbleUSE/tic-tac-toe-replay) | Type-safe gameplay with move history, time travel, branching, and replay. | React · TypeScript · Tailwind CSS |
-| [**Bloom Coffee & Barista Course Website**](https://github.com/humbleUSE/bloom-website) | A responsive marketing site exploring CUBE CSS, reusable patterns, and design tokens. | HTML · CSS · Vite |
-| [**DesignSystems Website**](https://github.com/humbleUSE/designsystems-website) | A responsive design-system showcase combining reusable layout patterns, design tokens, and CUBE CSS. | HTML · CSS · Tailwind CSS · Vite |
+| **[Tic-Tac-Toe — Zustand State Architecture](https://github.com/humbleUSE/tic-tac-toe-zustand)** | A UI/UX-focused study of Zustand architecture: composed `combine` + `persist` middleware, selective persistence, derived selectors with `useShallow`, focused component subscriptions, and navigable immutable move history. The game is a vehicle for exploring state design, performance-conscious React subscriptions, and polished interactions. | React 19 · TypeScript · Zustand · Tailwind CSS · Motion |
+| **[TechWire Feed](https://github.com/humbleUSE/techwire-feed)** *(in progress)* | A fast, content-focused news reader using the Hacker News Algolia API, with search, sorting, and pagination designed for smooth browsing. | React · TypeScript · API |
+| **BOOM Coffee Course Landing Page** | A responsive marketing landing page comparing CUBE CSS with Tailwind, BEM, and atomic CSS, with an emphasis on design tokens and reusable patterns. | HTML · CSS · CUBE CSS |
+| **DesignSystems-website** | A responsive design systems website focused on reusable UI foundations, scalable component patterns, and adaptable layouts. | React · TypeScript · CSS |
+| **cube-css-boilerplate** | A lightweight CUBE CSS boilerplate for structured, scalable styling and maintainable frontend architecture. | HTML · CSS · CUBE CSS |
 
-## Skills
+---
 
-- **Frontend:** React, TypeScript, JavaScript, HTML, CSS
-- **UI and styling:** Responsive design, accessibility, Tailwind CSS, CUBE CSS, design tokens
-- **State and data:** Zustand, React Context, reducer-based state management
-- **Tools:** Vite, Git, GitHub, Bun
+## Technical Stack
 
-## Currently learning
+**Frontend Core:** JavaScript · TypeScript · React · Next.js · Node.js
 
-Frontend architecture · CSS systems · React patterns · Performance optimization · Animation and interaction design
+**Styling & Design Systems:** HTML · CSS · Tailwind CSS · CUBE CSS · CSS Modules · Vanilla Extract · Design Tokens · Radix UI · Base UI · shadcn/ui
+
+**State, Data & Forms:** React Router · TanStack Query · React Hook Form · Zod · Zustand
+
+**Responsive UI & UX:** Accessibility testing · Responsive UI design · Type-safe UI engineering · Animation and motion design · Polypane · Responsively App
+
+**API & Collaboration:** Postman · Bruno
+
+**Tools & Workflow:** Git · GitHub · Vite · VS Code
+
+**AI Tools:** GitHub Copilot · ChatGPT · Claude · Gemini · Cursor
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" width="110" height="36" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" width="110" height="36" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" width="150" height="36" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" width="150" height="36" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" width="130" height="36" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" width="140" height="36" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" width="140" height="36" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" width="110" height="36" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" width="140" height="36" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" width="120" height="36" />
+</p>
+
+**Additional tools and practices:** Java · design tokens · accessibility testing · responsive UI design · type-safe UI engineering · performance-conscious frontend engineering · animation and interaction design
+
+**AI-assisted workflow:** Claude · ChatGPT · Gemini · GitHub Copilot · Cursor. I use these tools to accelerate development, debugging, and code review, and verify and test code before delivery.
+
+---
+
+## Continuous Learning
+
+CSS architecture and layout · JavaScript internals · React and Next.js architecture · responsive UI systems · performance optimization · animation and interaction design · UI and visual design
+
+---
 
 ## Certifications
 
-See my [certification portfolio](https://github.com/humbleUSE/credential-portfolio).
+**Issued by Microsoft (2025):**
+- AI concepts
+- Responsible AI with GitHub Copilot
+- Prompt engineering with GitHub Copilot
+- GitHub Copilot fundamentals
+- Management and customization considerations with GitHub Copilot
+- GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App
+- Using advanced GitHub Copilot features
+- Introduction to prompt engineering with GitHub Copilot
+- Web accessibility basics
+- HTML and CSS
+- Web development with Visual Studio Code
+- Bash
+
+---
 
 ## Contact
 
-- [Email](mailto:usifo.emmanuel2.dev@gmail.com)
-- Abeokuta, Nigeria
+- Email: usifo.emmanuel2.dev@gmail.com
+- Location: Abeokuta, Nigeria
 
-Open to opportunities in frontend engineering, design systems, developer experience, and programming instruction.
+I am open to opportunities in frontend engineering, design systems, developer experience, and programming instruction.

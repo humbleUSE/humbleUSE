@@ -75,19 +75,38 @@ CSS architecture and layout · JavaScript internals · React and Next.js archite
 
 ## Certifications
 
-**Issued by Microsoft (2025):**
-- AI concepts
-- Responsible AI with GitHub Copilot
-- Prompt engineering with GitHub Copilot
-- GitHub Copilot fundamentals
-- Management and customization considerations with GitHub Copilot
-- GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App
-- Using advanced GitHub Copilot features
-- Introduction to prompt engineering with GitHub Copilot
-- Web accessibility basics
-- HTML and CSS
-- Web development with Visual Studio Code
-- Bash
+<div align="center">
+
+### Microsoft Learn · Publicly Verifiable Credentials
+
+*Explore my Microsoft Learn achievements by topic. Each link opens its credential verification page.*
+
+</div>
+
+### AI & Prompt Engineering
+
+| Credential | Verify |
+|---|---|
+| **Introduction to AI concepts** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/QS3H585E?sharingId=5DEBCAE0C82E1726) |
+| **Responsible AI with GitHub Copilot** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/QS3H585E?sharingId=5DEBCAE0C82E1726) |
+| **Introduction to prompt engineering with GitHub Copilot** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/YES6J4TR?sharingId=5DEBCAE0C82E1726) |
+| **Introduction to prompt engineering with GitHub Copilot — Advanced** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/FMJT5E4X?sharingId=5DEBCAE0C82E1726) |
+
+### GitHub Copilot
+
+| Credential | Verify |
+|---|---|
+| **Management and customization considerations with GitHub Copilot** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/K6NZVP7B?sharingId=5DEBCAE0C82E1726) |
+| **GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/CXMDKPS9?sharingId=5DEBCAE0C82E1726) |
+| **Using advanced GitHub Copilot features** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/A4LHJ9D7?sharingId=5DEBCAE0C82E1726) |
+| **Introduction to GitHub Copilot** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/W2BS282N?sharingId=5DEBCAE0C82E1726) |
+
+### Web Development & Command Line
+
+| Credential | Verify |
+|---|---|
+| **Get started with web development using Visual Studio Code** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/9YQREPGU?sharingId=5DEBCAE0C82E1726) |
+| **Intro to Bash** | [View credential](https://learn.microsoft.com/api/achievements/share/en-us/UsifoEmmanuelSunday-5911/NVDRB7JF?sharingId=5DEBCAE0C82E1726) |
 
 ---
 

@@ -28,8 +28,6 @@ As a self-taught frontend engineer with a B.Sc. in Mathematics, I enjoy explorin
 | **[TechWire Feed](https://github.com/humbleUSE/techwire-feed)** *(in progress)* | A fast, content-focused news reader using the Hacker News Algolia API, with search, sorting, and pagination designed for smooth browsing. | React · TypeScript · API |
 | **BOOM Coffee Course Landing Page** | A responsive marketing landing page comparing CUBE CSS with Tailwind, BEM, and atomic CSS, with an emphasis on design tokens and reusable patterns. | HTML · CSS · CUBE CSS |
 | **DesignSystems-website** | A responsive design systems website focused on reusable UI foundations, scalable component patterns, and adaptable layouts. | React · TypeScript · CSS |
-| **cube-css-boilerplate** | A lightweight CUBE CSS boilerplate for structured, scalable styling and maintainable frontend architecture. | HTML · CSS · CUBE CSS |
-
 ---
 
 ## Technical Stack

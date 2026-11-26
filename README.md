@@ -2,9 +2,9 @@
 
 **Frontend Engineer** | React · TypeScript · Design Systems · Accessibility · Performance · AI-Assisted Development
 
-I am a self-taught frontend engineer with a B.Sc. in Mathematics, focused on building durable, scalable, and responsive interfaces that serve users across regions and continents.
+I am a professional React developer who cares deeply about understanding how the technology works under the hood. Through intensive research and hands-on investigation, I have developed a strong understanding of React's rendering and reconciliation model, Fiber architecture, hooks, state updates, and the render and commit phases. I bring that curiosity and attention to detail to building durable, scalable, and responsive interfaces that are maintainable, intuitive, and polished.
 
-I care deeply about product quality, frontend performance, and thoughtful interaction design. I enjoy creating interfaces that feel smooth, intuitive, and polished—especially when animation and visual detail improve usability.
+As a self-taught frontend engineer with a B.Sc. in Mathematics, I enjoy exploring the complex details behind the tools I use. My work focuses on frontend performance, purposeful interaction design, accessible experiences, and thoughtful software architecture, with continued interests in AI-assisted development and developer tooling.
 
 ---
 
